@@ -1,0 +1,36 @@
+@import '../../../../styles/_tokens';
+
+.dashboard-home {
+  .charts-row {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: $spacing-lg;
+
+    @media (max-width: $breakpoint-xl) {
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+.card {
+  background: $color-bg;
+  border-radius: $card-border-radius;
+  padding: 18px;
+  // box-shadow: $card-shadow;
+}
+
+.card-title {
+  margin: 0 0 10px 0;
+  font-weight: 600;
+  color: $color-text;
+}
+
+.chart-wrap {
+  height: 320px;
+}
+
+canvas {
+  max-width: 100%;
+  height: 100% !important;
+  display: block;
+}

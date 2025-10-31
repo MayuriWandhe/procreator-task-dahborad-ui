@@ -1,0 +1,40 @@
+<header class="app-header card">
+  <div class="header-left">
+    <button class="menu-btn" aria-label="Toggle menu" (click)="toggleSidenav()">
+      <span class="material-icons">menu</span>
+    </button>
+    <div class="breadcrumbs">
+      <span class="crumb-icon material-icons">dashboard</span>
+      <span class="crumb-text">Dashboards</span>
+      <span class="crumb-sep">/</span>
+      <span class="crumb-current">Default</span>
+    </div>
+  </div>
+
+  <div class="header-center">
+    <div class="search-pill">
+      <span class="material-icons search-icon">search</span>
+      <input class="search-input" placeholder="Search" aria-label="Search" />
+      <span class="search-shortcut">/</span>
+    </div>
+  </div>
+
+  <div class="header-right">
+    <button class="icon-btn" title="Toggle theme" aria-label="Toggle theme" (click)="toggleTheme()">
+      <span class="material-icons">{{ isDark ? 'wb_sunny' : 'dark_mode' }}</span>
+    </button>
+    <button class="icon-btn" title="History" aria-label="History">
+      <span class="material-icons">history</span>
+    </button>
+    <button class="icon-btn notif" title="Notifications" aria-label="Notifications">
+      <span class="material-icons">notifications_none</span>
+      <span class="notif-badge">2</span>
+    </button>
+    <button class="icon-btn" title="Layout" aria-label="Layout">
+      <span class="material-icons">view_day</span>
+    </button>
+    <button class="icon-btn" title="User" aria-label="User">
+      <span class="material-icons">person</span>
+    </button>
+  </div>
+</header>

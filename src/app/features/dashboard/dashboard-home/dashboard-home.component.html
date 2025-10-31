@@ -1,0 +1,27 @@
+<div class="dashboard-home">
+  <div class="charts-row">
+    <div class="card">
+      <h6 class="card-title">Traffic by Device</h6>
+      <div class="chart-wrap" style="height:320px;">
+        <canvas baseChart
+                [type]="'bar'"
+                [datasets]="barDatasets"
+                [labels]="barLabels"
+                [options]="barOptions">
+        </canvas>
+      </div>
+    </div>
+
+    <div class="card">
+      <h6 class="card-title">Traffic by Location</h6>
+      <div class="chart-wrap" style="height:320px;">
+        <canvas baseChart
+                [type]="'doughnut'"
+                [datasets]="doughnutDatasets"
+                [labels]="doughnutLabels"
+                [options]="doughnutOptions">
+        </canvas>
+      </div>
+    </div>
+  </div>
+</div>

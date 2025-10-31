@@ -1,0 +1,11 @@
+@import '../../../styles/_tokens';
+
+.kpi { padding: $card-padding; border-radius:$radius-md; min-height:70px; display:flex; flex-direction:column; justify-content:space-between; background: #EDEEFC;
+  .kpi-top { display:flex; justify-content:space-between; align-items:center; .label{font-size:$kpi-label-size;color:$color-muted;} }
+  .value { font-size:$kpi-value-size; color:$color-text; margin:8px 0; }
+  .kpi-bottom { display:flex; justify-content: space-between; align-items:center; gap:8px; .change{ font-size:$kpi-change-size; font-weight:600;} .change.up{ color:#10B981 } .change.down{ color:#EF4444 } .muted{ color:$color-muted; font-size:12px; } }
+}
+.bg-blue{ background:$color-kpi-blue; } .bg-sky{ background:$color-kpi-sky; } .bg-purple{ background:$color-kpi-purple; } .bg-green{ background:$color-kpi-green; }
+// Exact requested alternates
+.bg-alt1 { background: #EDEEFC; }
+.bg-alt2 { background: #E6F1FD; }

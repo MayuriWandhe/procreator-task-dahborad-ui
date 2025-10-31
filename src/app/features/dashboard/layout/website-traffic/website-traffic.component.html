@@ -1,0 +1,10 @@
+<section class="website-traffic card">
+  <h6 class="title">Traffic by Website</h6>
+  <ul class="traffic-list" aria-label="Website traffic list">
+    <li class="traffic-item" *ngFor="let it of items">
+      <span class="name">{{ it.name }}</span>
+      <span class="bar" aria-hidden="true">{{ repeatDashes(it.value) }}</span>
+      <!-- <span class="value">{{ it.value }}%</span> -->
+    </li>
+  </ul>
+</section>

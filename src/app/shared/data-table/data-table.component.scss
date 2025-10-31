@@ -1,0 +1,109 @@
+
+@import '../../../styles/_tokens';
+
+.data-table-card {
+   background-color: transparent;
+    box-shadow: none !important;
+
+  mat-card-header {
+    padding-bottom: 16px;
+    
+    mat-card-title {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 500;
+    }
+  }
+  
+  mat-card-content {
+    padding: 0 16px 16px 16px;
+  }
+}
+
+.table-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+  
+  .search-field {
+    width: 300px;
+    
+    @media (max-width: 768px) {
+      width: 100%;
+    }
+  }
+}
+
+.table-container {
+  overflow-x: auto;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 4px;
+}
+
+.data-table {
+  width: 100%;
+  
+  th {
+    font-weight: 600;
+    color: rgba(0, 0, 0, 0.87);
+    background-color: transparent;
+  }
+  
+  td {
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  }
+  
+  .table-row {
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    
+    &:hover {
+      background-color: rgba(0, 0, 0, 0.04);
+    }
+    
+    &:last-child td {
+      border-bottom: none;
+    }
+  }
+}
+
+.no-data {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  color: rgba(0, 0, 0, 0.6);
+  
+  mat-icon {
+    font-size: 48px;
+    width: 48px;
+    height: 48px;
+    margin-bottom: 16px;
+    opacity: 0.5;
+  }
+  
+  p {
+    margin: 0;
+    font-size: 16px;
+  }
+}
+
+mat-paginator {
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+  background-color: transparent;
+}
+
+// Responsive adjustments
+@media (max-width: 768px) {
+  .table-toolbar {
+    flex-direction: column;
+    gap: 16px;
+    align-items: stretch;
+  }
+  
+  .data-table {
+    font-size: 14px;
+  }
+}

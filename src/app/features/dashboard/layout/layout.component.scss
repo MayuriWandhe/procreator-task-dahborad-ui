@@ -1,0 +1,112 @@
+@import '../../../../styles/_tokens';
+
+.layout {
+  display: grid;
+  grid-template-rows: $header-height 1fr;
+  grid-template-columns: $sidebar-width 1fr $rightbar-width;
+  grid-template-areas:
+    'header header header'
+    'sidebar content rightbar';
+  min-height: 100vh;
+  background: $color-background;
+  overflow-x: hidden;
+}
+
+.layout__header {
+  grid-area: header;
+  position: sticky;
+  top: 0;
+  z-index: $z-sticky;
+}
+
+.layout__sidebar {
+  grid-area: sidebar;
+  border-right: 1px solid $color-border-light;
+  background: $color-surface;
+}
+
+.layout__content {
+  grid-area: content;
+  // padding: $spacing-lg;
+}
+
+.layout__rightbar {
+  grid-area: rightbar;
+  border-left: 1px solid $color-border-light;
+  background: $color-surface;
+}
+
+/* Tablet: collapse sidebar to tokenized collapsed width */
+@media (max-width: $breakpoint-lg) {
+  .layout {
+    grid-template-columns: $sidebar-width-collapsed 1fr $rightbar-width;
+  }
+  /* Hide sidebar by default on tablet */
+  .layout__sidebar { display: none; }
+  /* When toggled open */
+  .sidebar-open .layout__sidebar {
+    display: block;
+    position: fixed;
+    top: $header-height;
+    left: 0;
+    width: $sidebar-width;
+    height: calc(100vh - $header-height);
+    background: $color-surface;
+    border-right: 1px solid $color-border-light;
+    z-index: $z-fixed;
+    box-shadow: $shadow-lg;
+  }
+  .sidebar-open .layout::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    top: $header-height;
+    background: rgba(0,0,0,0.4);
+    z-index: $z-modal-backdrop;
+  }
+}
+
+/* Mobile: stack layout */
+@media (max-width: $breakpoint-md) {
+  .layout {
+    grid-template-rows: $header-height auto auto auto;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      'header'
+      'sidebar'
+      'content'
+      'rightbar';
+  }
+
+  .layout__sidebar {
+    border-right: none;
+    border-bottom: 1px solid $color-border-light;
+  }
+
+  .layout__rightbar {
+    border-left: none;
+    border-top: 1px solid $color-border-light;
+  }
+  /* Mobile: sidebar hidden by default, toggle to overlay */
+  .layout__sidebar { display: none; }
+  .sidebar-open .layout__sidebar {
+    display: block;
+    position: fixed;
+    top: $header-height;
+    left: 0;
+    width: $sidebar-width;
+    height: calc(100vh - $header-height);
+    background: $color-surface;
+    border-right: 1px solid $color-border-light;
+    z-index: $z-fixed;
+    box-shadow: $shadow-lg;
+  }
+  .sidebar-open .layout::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    top: $header-height;
+    background: rgba(0,0,0,0.4);
+    z-index: $z-modal-backdrop;
+  }
+}

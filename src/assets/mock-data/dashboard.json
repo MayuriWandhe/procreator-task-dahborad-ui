@@ -1,0 +1,83 @@
+{
+  "kpis": [
+    {
+      "title": "Views",
+      "value": "7,265",
+      "change": 5.4,
+      "changeLabel": "vs last month",
+      "icon": "visibility",
+      "color": "primary",
+      "trend": "up"
+    },
+    {
+      "title": "Visits",
+      "value": "3,671",
+      "change": 2.1,
+      "changeLabel": "vs last month",
+      "icon": "people",
+      "color": "success",
+      "trend": "up"
+    },
+    {
+      "title": "New Users",
+      "value": "156",
+      "change": -1.3,
+      "changeLabel": "vs last month",
+      "icon": "trending_down",
+      "color": "warning",
+      "trend": "down"
+    },
+    {
+      "title": "Active Users",
+      "value": "2,318",
+      "change": 0.8,
+      "changeLabel": "vs last month",
+      "icon": "schedule",
+      "color": "accent",
+      "trend": "up"
+    }
+  ],
+  "charts": {
+    "line": {
+      "labels": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul"],
+      "datasets": [
+        {
+          "label": "This Year",
+          "data": [120, 150, 180, 220, 260, 300, 340, 370, 390, 420, 450, 500],
+          "borderColor": "#1976d2",
+          "backgroundColor": "rgba(25,118,210,0.12)",
+          "tension": 0.4,
+          "fill": true
+        },
+        {
+          "label": "Last Year",
+          "data": [100, 130, 160, 200, 230, 260, 290, 310, 330, 350, 370, 400],
+          "borderColor": "#90caf9",
+          "backgroundColor": "rgba(144,202,249,0.12)",
+          "tension": 0.4,
+          "fill": true
+        }
+      ]
+    },
+    "bar": {
+      "labels": ["Desktop", "Mobile", "Tablet"],
+      "datasets": [
+        {
+          "label": "Sessions",
+          "data": [58, 34, 8],
+          "backgroundColor": ["#42a5f5", "#66bb6a", "#ffa726"]
+        }
+      ]
+    },
+    "doughnut": {
+      "labels": ["Americas", "EMEA", "APAC"],
+      "datasets": [
+        {
+          "data": [45, 30, 25],
+          "backgroundColor": ["#42a5f5", "#ab47bc", "#ff7043"],
+          "hoverBackgroundColor": ["#64b5f6", "#ba68c8", "#ff8a65"]
+        }
+      ]
+    }
+  }
+}

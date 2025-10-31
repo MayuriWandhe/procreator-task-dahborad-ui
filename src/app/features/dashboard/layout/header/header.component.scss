@@ -1,0 +1,98 @@
+@import '../../../../../styles/_tokens';
+
+.app-header {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap: 16px;
+  padding: 12px 18px;
+  background: $color-surface;
+  box-shadow: none;
+  border-bottom: 1px solid rgba(0,0,0,0.04);
+  height: 64px;
+  box-sizing: border-box;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-left, .header-center, .header-right {
+  display:flex;
+  align-items:center;
+  gap: 12px;
+}
+
+/* left */
+.header-left .menu-btn {
+  background: transparent;
+  border: none;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:40px;
+  height:40px;
+  border-radius:8px;
+}
+.breadcrumbs { display:flex; align-items:center; gap:8px; color:$color-muted; font-size:13px; }
+.crumb-icon { font-size:18px; color:$color-muted; }
+.crumb-text { color:$color-muted; }
+.crumb-current { color:$color-text; font-weight:600; }
+
+/* center: search */
+.header-center { flex:1; display:flex; justify-content:center; }
+.search-pill {
+  display:flex;
+  align-items:center;
+  width: 520px;
+  max-width: calc(100% - 40px);
+  background: rgba(255,255,255,0.85);
+  border-radius: 999px;
+  padding: 8px 14px;
+  border: 1px solid rgba(0,0,0,0.04);
+  box-shadow: 0 2px 8px rgba(15,23,42,0.03);
+}
+.search-icon { margin-right:8px; color:$color-muted; font-size:20px; }
+.search-input {
+  border:none;
+  outline:none;
+  background:transparent;
+  width:100%;
+  font-family: $font-family;
+  font-size:14px;
+  color:$color-text;
+}
+.search-shortcut {
+  margin-left:8px;
+  padding:2px 8px;
+  background: rgba(240,240,240,0.7);
+  border-radius:8px;
+  font-size:12px;
+  color:$color-muted;
+}
+
+/* right icons */
+.header-right { gap:10px; }
+.icon-btn {
+  position: relative;
+  background:transparent;
+  border:none;
+  width:40px; height:40px;
+  border-radius:8px;
+  display:flex; align-items:center; justify-content:center;
+}
+.icon-btn .material-icons { color:$color-muted; font-size:20px; }
+.icon-btn.notif { position:relative; }
+.notif-badge {
+  position:absolute;
+  top:6px; right:6px;
+  background:#FF4D4F; color:#fff;
+  width:18px; height:18px; font-size:11px;
+  display:flex; align-items:center; justify-content:center; border-radius:50%;
+}
+
+/* avatar */
+.avatar-wrap { display:flex; align-items:center; }
+.avatar { width:36px; height:36px; border-radius:50%; box-shadow:0 1px 6px rgba(0,0,0,0.06); }
+
+/* small utility */
+.muted { color:$color-muted; font-size:12px; }
